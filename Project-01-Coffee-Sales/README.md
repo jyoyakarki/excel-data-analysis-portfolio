@@ -28,3 +28,16 @@ This project explores coffee sales data using Microsoft Excel. The objective is 
 
 ## Dataset Source
 Practice dataset based on an Excel tutorial. This is an independent learning project.
+
+
+---
+
+## Dashboard Preview
+
+![Coffee Sales Dashboard](Dashboard.png)
+
+## Project Files
+
+[Download Coffee Sales Excel Workbook](Coffee_Sales_Analysis.xlsx)
+
+
