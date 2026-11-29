@@ -28,3 +28,16 @@ This project explores customer demographics and bike purchasing patterns using M
 
 ## Dataset Source
 Practice dataset based on an Excel tutorial. This is an independent learning project.
+
+
+---
+
+## Dashboard Preview
+
+![Bike Sales Dashboard](Dashboard_bike.png)
+
+## Project Files
+
+[Download Bike Sales Excel Workbook](Bike_Sales_Analysis.xlsx)
+
+
