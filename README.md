@@ -1,13 +1,15 @@
 
 # Excel Data Analysis Portfolio
 
-**Jyoya Karki | BSc IT Student**
+### Jyoya Karki | BSc IT Student
 
-Welcome to my Excel portfolio! This repository showcases my practical projects using Microsoft Excel, focusing on data organization, data cleaning, analysis, and dashboard creation.
+Welcome to my Excel portfolio!
 
-## About Me
+I am a BSc IT student specializing in Artificial Intelligence and Machine Learning, with an interest in data management and analysis.
 
-I am a fourth-year BSc IT student specializing in Artificial Intelligence and Machine Learning. I am interested in data management and analysis and enjoy working with spreadsheets to organize and understand information.
+This repository showcases my hands-on Excel projects, demonstrating skills in data cleaning, data organization, formulas, Pivot Tables, data analysis, and dashboard creation.
+
+---
 
 ## Technical Skills
 
@@ -20,43 +22,41 @@ I am a fourth-year BSc IT student specializing in Artificial Intelligence and Ma
 - Data Summarization
 - Charts and Dashboard Creation
 
-## Projects
+---
 
-### 1. Coffee Sales Analysis
+## My Projects
 
-**Tool:** Microsoft Excel
+### 01. Coffee Sales Analysis
 
-Analyzed coffee sales data to explore sales performance across different countries, coffee types, and customers.
+An Excel project exploring coffee sales performance, customer information, and product sales.
 
-**Tasks performed:**
-- Organized order, customer, and product data.
-- Used XLOOKUP and INDEX/MATCH formulas.
-- Created Pivot Tables to summarize sales.
-- Analyzed sales by country and coffee type.
-- Identified the top five customers.
-- Created a sales dashboard with charts.
+**Skills:** XLOOKUP, INDEX/MATCH, Pivot Tables, Sales Analysis, Dashboard Creation.
 
-**Skills:** Data Organization, Excel Formulas, Pivot Tables, Data Analysis, Dashboard Creation.
+![Coffee Sales Dashboard](Project-01-Coffee-Sales/Dashboard.png)
 
-### 2. Bike Sales Analysis
+[View Coffee Sales Project](Project-01-Coffee-Sales/)
 
-**Tool:** Microsoft Excel
+---
 
-Analyzed customer information and bike purchasing patterns using Excel.
+### 02. Bike Sales Analysis
 
-**Tasks performed:**
-- Cleaned and standardized customer information.
-- Used IF formulas to create age categories.
-- Created Pivot Tables.
-- Analyzed customer income and purchasing patterns.
-- Explored age groups and commute distances.
-- Created a dashboard to present findings.
+An Excel project exploring customer demographics and bike purchasing patterns.
 
-**Skills:** Data Cleaning, Data Transformation, IF Functions, Pivot Tables, Data Visualization.
+**Skills:** Data Cleaning, IF Functions, Pivot Tables, Customer Segmentation, Dashboard Creation.
+
+![Bike Sales Dashboard](Project-02-Bike-Sales/Dashboard_bike.png)
+
+[View Bike Sales Project](Project-02-Bike-Sales/)
+
+---
 
 ## Learning Outcomes
 
-These projects helped me develop practical Excel skills, improve my understanding of data organization, and learn how to summarize and present information using dashboards.
+Through these projects, I developed practical experience in organizing datasets, applying Excel formulas, cleaning information, summarizing data, and presenting findings through dashboards.
+
+I am continuously improving my technical skills and looking forward to applying them in a professional environment.
+
+---
 
 
 
